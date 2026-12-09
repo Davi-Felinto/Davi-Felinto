@@ -42,7 +42,7 @@ Busco unir fundamentos sólidos de engenharia de software (POO, modelagem de dad
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| 🩺 **Notorius System** _(privado — case disponível sob pedido)_ | SaaS multi-tenant de agenda e prontuário para clínicas, isolamento por tenant com Row-Level Security e conformidade LGPD. | .NET 10 Minimal APIs, Dapper, PostgreSQL/Supabase RLS, Tailwind v4, Docker |
+| 🩺 **[Notorius System](https://github.com/Davi-Felinto/notorius-case)** _(em piloto com clínica real · ver case)_ | SaaS multi-tenant de agenda e prontuário para clínicas, isolamento por tenant com Row-Level Security e conformidade LGPD. | .NET 10 Minimal APIs, Dapper, PostgreSQL/Supabase RLS, Tailwind v4, Docker |
 | 🏥 **[Clinix — Sistema de Agendamento e Prontuário](https://github.com/Davi-Felinto/Sistema-de-Agendamento-e-Pronturio-para-Clinicas-Pequenas)** | Sistema de gestão clínica, agendamento sem conflitos e prontuário em conformidade com a LGPD. | C#, .NET 8, MySQL, JS, HTML/CSS |
 | 📊 **[HumanData RH Solutions](https://github.com/Davi-Felinto/HumanDataRHSolutions)** | Modelagem relacional completa para RH: normalização (1NF–3NF), DDL/DML e consultas analíticas. | MySQL, Modelagem Relacional |
 | 🐍 **[Lógica de Programação e POO](https://github.com/Davi-Felinto/Logica-de-Programacao)** | Exercícios e implementações de lógica, algoritmos e paradigma orientado a objetos. | Python, Algoritmos |
